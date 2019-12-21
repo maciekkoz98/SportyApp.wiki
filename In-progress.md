@@ -1,4 +1,4 @@
-SportyApp - current tasks
+# SportyApp - current tasks
 
 # In progress
 
