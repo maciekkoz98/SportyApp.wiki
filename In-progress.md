@@ -13,5 +13,7 @@
 
 # To do
 
-### User class
-* search engine - #6
+* search engines for user/game/facility (no suggestions)
+* user types (player/administrator, possibly facility administrator too)
+* spring security
+* search engine with suggestions
